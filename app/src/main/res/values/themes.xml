@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.TicTocToe" parent="android:Theme.Material.Light.NoActionBar.Fullscreen">
+    </style>
+
+    <style name="Theme.Splash_Screen" parent="android:Theme.Material.Light.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">#F5AF4D</item>
+    </style>
+
+</resources>

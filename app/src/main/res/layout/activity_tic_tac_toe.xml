@@ -1,0 +1,535 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Tic_Tac_Toe"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:background="@drawable/main_background"
+    android:id="@+id/mainLayoutTicTacToeScreen">
+
+    <ImageView
+        android:id="@+id/IvGift"
+        android:layout_width="39dp"
+        android:layout_height="39dp"
+        android:layout_marginTop="16dp"
+        android:src="@drawable/giftred"
+        android:background="@drawable/gift_formating"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.862"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="MissingConstraints" />
+
+
+    <Button
+        android:id="@+id/btnArrowBack"
+        android:layout_width="39dp"
+        android:layout_height="39dp"
+        android:background="@drawable/round_botton"
+        android:drawableStart="@drawable/baseline_navigate_before_24"
+        android:drawablePadding="15dp"
+        android:padding="7.5dp"
+        android:text=""
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.169"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.167"
+        tools:ignore="MissingConstraints" />
+
+
+    <Button
+        android:id="@+id/btnEmergency"
+        android:layout_width="60dp"
+        android:layout_height="39dp"
+        android:background="@drawable/idea_button_radius"
+        android:drawableStart="@drawable/baseline_build_24"
+        android:paddingLeft="7.5dp"
+        android:paddingRight="3dp"
+        android:fontFamily="@font/righteous"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:text="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.827"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.223"
+        tools:ignore="MissingConstraints"
+        android:layout_marginTop="3dp"/>
+
+    <Button
+        android:id="@+id/btnIdea"
+        android:layout_width="60dp"
+        android:layout_height="39dp"
+        android:background="@drawable/idea_button_radius"
+        android:drawableStart="@drawable/baseline_lightbulb_24"
+        android:paddingLeft="7.5dp"
+        android:paddingRight="3dp"
+        android:textColor="@color/white"
+        android:fontFamily="@font/righteous"
+        android:text="0"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.726"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.806"
+        android:layout_marginLeft="1dp"/>
+
+<!--    <ImageView-->
+<!--        android:id="@+id/imageView"-->
+<!--        android:layout_width="39dp"-->
+<!--        android:layout_height="39dp"-->
+<!--        android:scaleType="centerInside"-->
+<!--        android:src="@drawable/vs"-->
+<!--        app:layout_constraintBottom_toTopOf="@+id/gridLayout"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:layout_constraintVertical_bias="0.763" />-->
+
+    <GridLayout
+        android:id="@+id/gridLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/grid_radius"
+        android:columnCount="3"
+        android:padding="7dp"
+        android:rowCount="3"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.502"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.59">
+
+
+        <Button
+            android:id="@+id/btn1"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="2dp"
+            android:background="@drawable/radius"
+            android:fontFamily="@font/righteous"
+            android:onClick="Check"
+            android:soundEffectsEnabled="true"
+            android:textColor="@color/white"
+            android:textSize="40dp" />
+<!--        android:backgroundTint=""-->
+
+        <Button
+            android:id="@+id/btn2"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="2dp"
+            android:background="@drawable/radius"
+
+            android:onClick="Check"
+            android:textSize="40dp"
+            android:textColor="@color/white"
+            android:fontFamily="@font/righteous"/>
+<!--        android:backgroundTint="#EE9517"-->
+
+        <Button
+            android:id="@+id/btn3"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="2dp"
+            android:background="@drawable/radius"
+            android:fontFamily="@font/righteous"
+            android:onClick="Check"
+            android:textSize="40dp"
+            android:textColor="@color/white"/>
+<!--        android:backgroundTint="#EE9517"-->
+
+        <Button
+            android:id="@+id/btn4"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="2dp"
+            android:background="@drawable/radius"
+            android:fontFamily="@font/righteous"
+            android:onClick="Check"
+            android:textSize="40dp"
+            android:textColor="@color/white"/>
+<!--        android:backgroundTint="#EE9517"-->
+
+        <Button
+            android:id="@+id/btn5"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="2dp"
+            android:background="@drawable/radius"
+            android:fontFamily="@font/righteous"
+            android:onClick="Check"
+            android:textSize="40dp"
+            android:textColor="@color/white"/>
+<!--        android:backgroundTint="#EE9517"-->
+
+        <Button
+            android:id="@+id/btn6"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="2dp"
+            android:background="@drawable/radius"
+            android:fontFamily="@font/righteous"
+            android:onClick="Check"
+            android:textSize="40dp"
+            android:textColor="@color/white"/>
+<!--        android:backgroundTint="#EE9517"-->
+
+        <Button
+            android:id="@+id/btn7"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="2dp"
+            android:background="@drawable/radius"
+            android:fontFamily="@font/righteous"
+            android:onClick="Check"
+            android:textSize="40dp"
+            android:textColor="@color/white"/>
+<!--        android:backgroundTint="#EE9517"-->
+
+        <Button
+            android:id="@+id/btn8"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="2dp"
+            android:background="@drawable/radius"
+            android:fontFamily="@font/righteous"
+            android:onClick="Check"
+            android:textSize="40dp"
+            android:textColor="@color/white"/>
+<!--        android:backgroundTint="#EE9517"-->
+
+        <Button
+            android:id="@+id/btn9"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="2dp"
+            android:background="@drawable/radius"
+            android:fontFamily="@font/righteous"
+            android:onClick="Check"
+            android:textSize="40dp"
+            android:textColor="@color/white"/>
+<!--        android:backgroundTint="#EE9517"-->
+
+
+    </GridLayout>
+
+<!--    <Button-->
+<!--        android:id="@+id/btnVolume"-->
+<!--        android:layout_width="39dp"-->
+<!--        android:layout_height="39dp"-->
+<!--        android:background="@drawable/round_botton"-->
+
+<!--        android:drawableStart="@drawable/baseline_volume_up_24"-->
+<!--        android:padding="7.5dp"-->
+<!--        android:text=""-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.827"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:layout_constraintVertical_bias="0.167" />-->
+    <ImageButton
+        android:id="@+id/IvVolume"
+        android:layout_width="39dp"
+        android:layout_height="39dp"
+        android:background="@drawable/round_botton"
+        android:src="@drawable/baseline_volume_up_24"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.827"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.167" />
+
+    <Button
+        android:id="@+id/btnRestart"
+        android:layout_width="39dp"
+        android:layout_height="39dp"
+        android:background="@drawable/restart_button_radius"
+        android:drawableStart="@drawable/baseline_refresh_24"
+        android:padding="7.5dp"
+        android:text=""
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.561"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.806"
+        android:layout_marginHorizontal="2dp"/>
+
+    <Button
+        android:id="@+id/btnVideo"
+        android:layout_width="39dp"
+        android:layout_height="39dp"
+        android:background="@drawable/round_botton"
+        android:drawableStart="@drawable/baseline_ondemand_video_24"
+        android:padding="7.5dp"
+        android:text=""
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.439"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.806"
+        android:layout_marginHorizontal="1dp"/>
+
+    <Button
+        android:id="@+id/btnUndo"
+        android:layout_width="60dp"
+        android:layout_height="39dp"
+        android:allowUndo="false"
+        android:background="@drawable/round_botton"
+        android:drawableStart="@drawable/baseline_undo_24"
+        android:paddingLeft="7.5dp"
+        android:paddingRight="3dp"
+        android:text="0"
+        android:textStyle="bold"
+        android:fontFamily="@font/righteous"
+        android:textColor="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.274"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.806"
+        tools:ignore="MissingConstraints"
+        android:layout_marginRight="2dp"/>
+
+    <TextView
+        android:id="@+id/tvPlayerX"
+        android:layout_width="119dp"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:fontFamily="@font/righteous"
+        android:paddingLeft="10dp"
+        android:textSize="15dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.267"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.28" />
+    <TextView
+        android:id="@+id/tvPlayerPointX"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/righteous"
+        android:layout_marginTop="5dp"
+        android:textSize="15dp"
+        android:paddingLeft="17dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.205"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvPlayerX"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <TextView
+        android:id="@+id/textView7"
+        android:layout_width="39dp"
+        android:layout_height="70dp"
+        android:text="|"
+        android:textAlignment="center"
+        android:textSize="40dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.285" />
+
+    <TextView
+        android:id="@+id/tvPlayerY"
+        android:layout_width="119dp"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:fontFamily="@font/righteous"
+        android:textSize="15dp"
+        android:paddingLeft="10dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.75"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.28" />
+    <TextView
+        android:id="@+id/tvPlayerPointY"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/righteous"
+        android:layout_marginTop="5dp"
+        android:textSize="15dp"
+        android:paddingLeft="17dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.616"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvPlayerY"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <TextView
+        android:id="@+id/tvDisplay"
+        android:layout_width="250dp"
+        android:layout_height="39dp"
+        android:fontFamily="@font/righteous"
+        android:text=""
+        android:paddingTop="10dp"
+        android:textAlignment="center"
+        android:textColor="@color/primary_color"
+        android:textSize="18dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.496"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.357" />
+
+
+    <!--    <TextView-->
+<!--        android:id="@+id/tvPlayerPointX"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:fontFamily="@font/righteous"-->
+<!--        android:layout_marginTop="5dp"-->
+<!--        android:textSize="15dp"-->
+<!--        android:paddingLeft="17dp"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.205"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toBottomOf="@+id/tvPlayerX"-->
+<!--        app:layout_constraintVertical_bias="0.0" />-->
+
+<!--    <TextView-->
+<!--        android:id="@+id/tvPlayerPointY"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--       android:fontFamily="@font/righteous"-->
+<!--        android:layout_marginTop="5dp"-->
+<!--        android:textSize="15dp"-->
+<!--        android:paddingLeft="17dp"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.616"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toBottomOf="@+id/tvPlayerY"-->
+<!--        app:layout_constraintVertical_bias="0.0" />-->
+
+    <!--    <TextView-->
+<!--        android:id="@+id/textView"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:fontFamily="@font/artifika"-->
+<!--        android:text="Regular"-->
+<!--        android:textColor="@color/black"-->
+<!--        android:textSize="20dp"-->
+<!--        android:textStyle="bold"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.206"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:layout_constraintVertical_bias="0.162" />-->
+
+<!--    <Button-->
+<!--        android:id="@+id/button5"-->
+<!--        android:layout_width="35dp"-->
+<!--        android:layout_height="35dp"-->
+<!--        android:background="@drawable/view_list_radius_button"-->
+<!--        android:drawableStart="@drawable/baseline_view_list_24"-->
+<!--        android:padding="6.1dp"-->
+<!--        android:text=""-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.182"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:layout_constraintVertical_bias="0.221" />-->
+
+
+<!--    <Button-->
+<!--        android:layout_width="102dp"-->
+<!--        android:layout_height="35dp"-->
+<!--        android:background="@drawable/ask_friend_radius"-->
+<!--        android:fontFamily="@font/artifika"-->
+<!--        android:text="Ask Friend"-->
+<!--        android:textAllCaps="false"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.8"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:layout_constraintVertical_bias="0.245" />-->
+
+    <!--    android:drawableEnd="@drawable/baseline_monetization_on_24"-->
+<!--    android:drawablePadding="5dp"-->
+<!--    android:paddingLeft="5dp"-->
+<!--    android:paddingRight="9dp"-->
+<!--    <Button-->
+<!--        android:id="@+id/button8"-->
+<!--        android:layout_width="135dp"-->
+<!--        android:layout_height="33dp"-->
+<!--        android:background="@drawable/coin_counter_radius"-->
+<!--        android:drawableStart="@drawable/baseline_monetization_on_"-->
+<!--        android:drawableEnd="@drawable/baseline_add_24"-->
+<!--        android:drawablePadding="10dp"-->
+<!--        android:fontFamily="@font/artifika"-->
+<!--        android:paddingStart="-4dp"-->
+<!--        android:paddingLeft="0dp"-->
+<!--        android:paddingRight="7dp"-->
+<!--        android:text="888"-->
+<!--        android:textStyle="bold"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.789"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:layout_constraintVertical_bias="0.163" />-->
+<!--    <View-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:background="@drawable/winning_line"-->
+<!--        android:id="@+id/winning_line"-->
+<!--        tools:ignore="MissingConstraints" />-->
+
+<!--    <com.google.android.gms.ads.AdView-->
+<!--        android:id="@+id/adView"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_alignParentBottom="true"-->
+<!--        android:layout_centerHorizontal="true"-->
+<!--        app:adSize="SMART_BANNER"-->
+<!--        app:adUnitId= "ca-app-pub-3940256099942544/1033173712"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.0"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:layout_constraintVertical_bias="1.0">-->
+
+<!--    </com.google.android.gms.ads.AdView>-->
+<!--    app:adUnitId="ca-app-pub-4081319483932380/9888276927"-->
+
+    <RelativeLayout
+        android:id="@+id/banner"
+        android:layout_width="320dp"
+        android:layout_height="50dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.494"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="1.0" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
